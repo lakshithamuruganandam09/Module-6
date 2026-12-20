@@ -15,6 +15,11 @@ To write a Python program that demonstrates class inheritance by creating a pare
 
 ## 💻 PROGRAM:
 
+<img width="382" height="470" alt="image" src="https://github.com/user-attachments/assets/bc4f4da5-e69b-4a79-a4a7-417ec33ec236" />
+
 ## OUTPUT
 
+<img width="77" height="70" alt="image" src="https://github.com/user-attachments/assets/230bce3d-3dd4-45c4-bd80-97b2e24bfa86" />
+
 ## RESULT
+A Python program demonstrating method overriding was written by defining a base class Fish with a type() method printing "fish", creating a subclass Shark that overrides type() to print "shark", instantiating obj_goldfish and obj_hammerhead, and looping over both objects to call type().
